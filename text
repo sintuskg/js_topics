@@ -1,0 +1,12 @@
+//java script context
+
+let val1 = 41;
+let val2 = 10;
+function addtwo(num1,num2){
+    let total = num1+num2;
+    return total;
+}
+console.log(addtwo(val1,val2));
+let sum2 = addtwo(2,5);
+
+//1. global execution               memory phase
